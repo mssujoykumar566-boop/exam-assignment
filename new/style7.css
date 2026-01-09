@@ -1,0 +1,301 @@
+*{
+    margin: 0;
+    padding: 0;
+     font-family: "Inter", sans-serif;
+     box-sizing: border-box;
+}
+.container{
+    width: 1360px;
+    margin: auto;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* background-color: #fff; */
+    border: 1px solid #fff;
+    padding: 16px 0;
+}
+    
+.navbar ul{
+    display: flex;
+    gap: 50px;
+}
+.navbar ul li{
+    list-style: none;
+}
+
+.navbar ul li a {
+     font-size: 16px;
+    font-weight: 500;
+    color: #000;
+    text-decoration: none;
+}
+.btn{
+    width: 166px;
+    font-size: 16px;
+    font-weight: 500;
+    background-color: #469165;
+    color: #fff;
+    border-radius: 4px;
+    padding: 16px;
+}
+/* navbar part css */
+/* banner part css */
+#section{
+    /* width: 2042px;
+    height: 1363px; */
+    background-image: url(../image/programming1.jpg);
+    background-repeat: repeat;
+    background-size: cover;
+}
+.banner{
+    text-align: center;
+    align-items: center;
+    /* width: 1360px;
+    height: 379px; */
+    margin: auto;
+   padding: 20%;
+}
+.span{
+    display: inline-block;
+     color: #469165;
+     font-size: 16px;
+    font-weight: 500;
+border: 1px solid #fff;
+background-color: #ffffff;
+margin-bottom: 10px;
+
+    border-radius: 50px;
+    padding: 10px;
+    
+}
+
+.banner div span{
+   color: #469165;
+   
+}
+.banner div h1{
+     font-size: 72px;
+    font-weight: 700;
+   color: #ffffff;
+}
+.banner div p{
+    font-size: 18px;
+    font-weight: 500;
+   color: #ffffff;
+   line-height: 1.5;
+}
+
+
+.hover{
+     
+    margin-top: 20px;
+     font-size: 16px;
+    font-weight: 500;
+    margin-top: 32px;
+    position: relative;
+}
+.hover a{
+   width: 250px;
+  color: #ffffff;
+  border: 1px solid;
+  /* border-radius: 1px; */
+  padding: 16px 46px;
+}
+.banner div a:hover{
+ background-color: #469165;
+}
+.hover::before{
+     content:"";
+    width: 0%;
+    height: 4px;
+    position: absolute;
+    top: opx;
+    left: 0px;
+    background-color: #469165;
+}
+
+
+/* banner part css */
+/* banner part2 css */
+.notes{
+     text-align: center;
+    width: 1360px;
+    margin: auto;
+    margin-top: 50px;
+}
+.notes h2{
+    font-size: 48px;
+    font-weight: 700;
+    margin-top: 30px;
+}
+.notes p{
+    font-size: 16px;
+    font-weight: 500;
+    margin-top: 16px;
+}
+.services{
+    margin-top: 50px;
+    display: flex;
+    /* flex-wrap: wrap; */
+    /* justify-content: center; */
+    text-align: center;
+    gap: 30px;
+
+}
+.service{
+     width: 322px;
+     /* height: 300px; */
+    border: 0.5px solid #E3E3E3;
+    border-radius: 10px;
+    padding: 15px ;
+    /* transition: 0.3s linear; */
+}
+
+.servicesbox{
+    /* width: 274px; */
+    /* margin: 50px; */
+}
+.servicesbox h4{
+   margin-top: 16px;
+   font-size: 24px;
+   font-weight: 500;
+   color: #001931;
+
+}
+.servicesbox p{
+   margin-top: 16px;
+   font-size: 16px;
+   font-weight: 500;
+   color: #627382;
+
+}
+
+
+
+/* banner part2 css */
+
+/* banner part3 css */
+.section3{
+    margin: auto;
+/* width: 1320px; */
+margin: 100px 50px;
+}
+.notes-1{
+    width: 1360px;
+    margin: auto;
+    margin-top: 50px;
+}
+.back{
+    display: flex;
+    gap: 50px;
+}
+.back img{
+    width: 600px;
+}
+.back-2{
+    width: 700px;
+    height: 396px;
+ margin: 100px 0;
+}
+.back-2 span{
+   font-size: 16px;
+   font-weight: 500;
+   color: #469165;
+}
+.back-2 h2{
+   font-size: 48px;
+   font-weight: 700;
+   color: #001931;
+}
+.back-2 p{
+   font-size: 16px;
+   font-weight: 500;
+   color: #627382;
+}
+.back-2 ul{
+    margin-top: 20px;
+    list-style: none;
+}
+.back-2 ul{
+    font-size: 16px;
+    font-weight: 500;
+   color: #001931;
+   line-height: 1.5;
+}
+
+/* banner part3 css */
+
+/* banner part4 css */
+.note-1{
+    width: 1360px;
+    height: 384px;
+    background-color: #F7F6F2;
+    text-align: center;
+    justify-content: center;
+    padding: 100px;
+    margin-bottom: 50px;
+}
+.ready h2{
+    font-size: 40px;
+    font-weight: 700;
+    color: #001931;
+    margin-top: 10px;
+}
+.ready p{
+font-size: 16px;
+font-weight: 500;
+color: #627382;
+margin-top: 10px;
+}
+
+
+.note-2 a{
+    display: inline-block;
+    font-size: 16px;
+    font-weight: 700;
+    background-color: #469165;
+    color: #ffffff;
+   margin-top: 15px;
+}
+note-2 p{
+font-size: 16px;
+font-weight: 500;
+color: #627382;
+margin-top: 16px;
+}
+/* 
+
+/* banner part4 css */
+/* footer part css */
+#footer{
+    background-color: #001931;
+    /* margin: auto; */
+    width: 100%;
+    padding: 0 100px;
+   
+}
+.footer-1{
+    /* width: 1360px;
+    height: 348px; */
+    /* margin: auto; */
+     display: flex;
+justify-content: space-between;
+    align-items: center;
+}
+.footer_left{
+    width: 200px;
+    color: #ffffff;
+}
+.end{
+    color: #ffffff;
+    justify-content: center;
+    text-align: center;
+    padding-bottom: 15px;
+}
+
+/* footer part css */
+
+
+
