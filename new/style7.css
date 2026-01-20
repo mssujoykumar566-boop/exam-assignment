@@ -5,11 +5,13 @@
      box-sizing: border-box;
 }
 .container{
-    width: 1360px;
+    max-width: 1360px;
+    width: 100%;
     margin: auto;
 }
 .navbar{
     display: flex;
+    flex-flow: row wrap;
     justify-content: space-between;
     align-items: center;
     /* background-color: #fff; */
@@ -19,6 +21,7 @@
     
 .navbar ul{
     display: flex;
+    flex-flow: row wrap;
     gap: 50px;
 }
 .navbar ul li{
@@ -95,6 +98,7 @@ margin-bottom: 10px;
     font-weight: 500;
     margin-top: 32px;
     position: relative;
+    transition: 0.3d linear;
 }
 .hover a{
    width: 250px;
@@ -138,25 +142,25 @@ margin-bottom: 10px;
 .services{
     margin-top: 50px;
     display: flex;
+    flex-flow: row wrap;
     /* flex-wrap: wrap; */
     /* justify-content: center; */
     text-align: center;
-    gap: 30px;
+    gap: 20px;
 
 }
 .service{
      width: 322px;
-     /* height: 300px; */
+     height: 300px;
     border: 0.5px solid #E3E3E3;
     border-radius: 10px;
-    padding: 15px ;
-    /* transition: 0.3s linear; */
+    padding: 50px ;
 }
 
-.servicesbox{
-    /* width: 274px; */
-    /* margin: 50px; */
-}
+/* .servicesbox{
+    width: 274px; 
+     margin:auto;
+} */
 .servicesbox h4{
    margin-top: 16px;
    font-size: 24px;
@@ -189,6 +193,7 @@ margin: 100px 50px;
 }
 .back{
     display: flex;
+    flex-flow: row wrap;
     gap: 50px;
 }
 .back img{
@@ -233,7 +238,7 @@ margin: 100px 50px;
     height: 384px;
     background-color: #F7F6F2;
     text-align: center;
-    justify-content: center;
+    /* justify-content: center; */
     padding: 100px;
     margin-bottom: 50px;
 }
@@ -281,8 +286,9 @@ margin-top: 16px;
     height: 348px; */
     /* margin: auto; */
      display: flex;
-justify-content: space-between;
-    align-items: center;
+     flex-flow: row wrap;
+     justify-content: space-between;
+     align-items: center;
 }
 .footer_left{
     width: 200px;
